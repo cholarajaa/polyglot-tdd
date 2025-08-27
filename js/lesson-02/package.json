@@ -1,0 +1,16 @@
+{
+  "name": "lesson-02",
+  "version": "1.0.0",
+  "description": "Project setup",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "jest": "^30.1.0"
+  }
+}
